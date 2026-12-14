@@ -4,9 +4,9 @@
 
 ## 下载
 
-最新版 v1.0.0：
+最新版 v1.0.0（Windows 包 2026-12-14 更新）：
 
-- [Windows 版下载（46.9 MB）](https://github.com/zhiyi799/astral-bloom/releases/download/v1.0.0/astral-bloom-windows-v1.0.0.zip) — 解压后双击 GalgameOnline.exe
+- [Windows 版下载（79.1 MB，2026-12-14 更新）](https://github.com/zhiyi799/astral-bloom/releases/download/v1.0.0/astral-bloom-windows-v1.0.0.zip) — 解压后双击 GalgameOnline.exe
 - [Linux 版下载（44.4 MB）](https://github.com/zhiyi799/astral-bloom/releases/download/v1.0.0/astral-bloom-linux-v1.0.0.zip) — 解压后运行 GalgameOnline.x86_64
 
 也可以在 [Releases](https://github.com/zhiyi799/astral-bloom/releases) 里下载最新版。
